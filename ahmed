@@ -1,0 +1,140 @@
+AL-MUNTAFAC-SMS/
+│
+├── README.md
+├── .gitignore
+├── package.json
+├── docker-compose.yml
+│
+├── frontend/                  # Website-ka muuqda (User Interface)
+│   │
+│   ├── public/
+│   │   ├── images/
+│   │   ├── logos/
+│   │   ├── icons/
+│   │   └── documents/
+│   │
+│   └── src/
+│       │
+│       ├── assets/
+│       │   ├── images/
+│       │   ├── fonts/
+│       │   └── styles/
+│       │
+│       ├── components/        # Qaybaha la isticmaalo marar badan
+│       │   ├── Navbar/
+│       │   ├── Sidebar/
+│       │   ├── Footer/
+│       │   ├── Cards/
+│       │   └── Tables/
+│       │
+│       ├── layouts/
+│       │   ├── AdminLayout/
+│       │   ├── TeacherLayout/
+│       │   ├── ParentLayout/
+│       │   └── StudentLayout/
+│       │
+│       ├── pages/
+│       │   │
+│       │   ├── Public/
+│       │   │   ├── Home.jsx
+│       │   │   ├── About.jsx
+│       │   │   ├── Programs.jsx
+│       │   │   ├── Teachers.jsx
+│       │   │   └── Contact.jsx
+│       │   │
+│       │   ├── Auth/
+│       │   │   ├── Login.jsx
+│       │   │   └── Register.jsx
+│       │   │
+│       │   ├── Admin/
+│       │   │   ├── Dashboard.jsx
+│       │   │   ├── Students.jsx
+│       │   │   ├── Teachers.jsx
+│       │   │   ├── Classes.jsx
+│       │   │   ├── Attendance.jsx
+│       │   │   ├── Exams.jsx
+│       │   │   ├── Finance.jsx
+│       │   │   └── Reports.jsx
+│       │   │
+│       │   ├── Teacher/
+│       │   │   ├── Dashboard.jsx
+│       │   │   ├── MyClasses.jsx
+│       │   │   ├── QuranTracking.jsx
+│       │   │   └── Marks.jsx
+│       │   │
+│       │   ├── Parent/
+│       │   │   ├── Dashboard.jsx
+│       │   │   ├── Children.jsx
+│       │   │   └── Payments.jsx
+│       │   │
+│       │   └── Student/
+│       │       ├── Dashboard.jsx
+│       │       └── Results.jsx
+│       │
+│       ├── services/
+│       │   ├── api.js
+│       │   ├── authService.js
+│       │   └── paymentService.js
+│       │
+│       ├── hooks/
+│       ├── context/
+│       ├── routes/
+│       └── App.jsx
+│
+│
+├── backend/                   # Server-ka iyo API
+│   │
+│   ├── src/
+│   │   │
+│   │   ├── controllers/
+│   │   │   ├── studentController.js
+│   │   │   ├── teacherController.js
+│   │   │   ├── feeController.js
+│   │   │   └── examController.js
+│   │   │
+│   │   ├── models/
+│   │   │   ├── User.js
+│   │   │   ├── Student.js
+│   │   │   ├── Teacher.js
+│   │   │   └── Payment.js
+│   │   │
+│   │   ├── routes/
+│   │   │   ├── authRoutes.js
+│   │   │   ├── studentRoutes.js
+│   │   │   ├── teacherRoutes.js
+│   │   │   └── paymentRoutes.js
+│   │   │
+│   │   ├── middleware/
+│   │   │   ├── auth.js
+│   │   │   └── permissions.js
+│   │   │
+│   │   ├── database/
+│   │   │   ├── migrations/
+│   │   │   └── seeders/
+│   │   │
+│   │   ├── uploads/
+│   │   │   ├── students/
+│   │   │   └── documents/
+│   │   │
+│   │   └── server.js
+│
+│
+├── database/
+│   ├── schema.sql
+│   ├── erd-diagram/
+│   └── backups/
+│
+├── docs/
+│   ├── requirements.md
+│   ├── database-design.md
+│   ├── api-documentation.md
+│   └── user-manual.md
+│
+├── tests/
+│   ├── frontend-tests/
+│   └── backend-tests/
+│
+└── deployment/
+    ├── docker/
+    ├── cloud-config/
+    └── server-setup.md
